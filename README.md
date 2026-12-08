@@ -2,9 +2,9 @@
 
 # Hi, I'm Samuel Ojetunde
 
-### AI Engineer (Backend) · Python · Go · TypeScript · Data Science student
+### AI Engineer: learning, building and growing
 
-I build LLM-powered backend systems and ship them to production.
+Python · Go · TypeScript · LLM agents · Data Science student at Miva Open University
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samuel--ojetunde-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/samuel-ojetunde)
 [![Email](https://img.shields.io/badge/Email-samuelojetunde898%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuelojetunde898@gmail.com)
